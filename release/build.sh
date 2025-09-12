@@ -10,6 +10,8 @@ echo Building JAR...
 
 cd ..
 ./gradlew jar
+# JAVA_HOME must be set here because Gradle wants our pwd to be the project's home dir
+JAVA_HOME=$(./gradlew -q printJavaHome)
 cd release/
 echo
 

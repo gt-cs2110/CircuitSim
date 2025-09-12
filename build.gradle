@@ -19,6 +19,12 @@ java {
 	}
 }
 
+task printJavaHome {
+    doLast {
+        println org.gradle.internal.jvm.Jvm.current().javaHome
+    }
+}
+
 // In this section you declare where to find the dependencies of your project
 repositories {
 	// Use mavenCentral for resolving dependencies
